@@ -40,6 +40,7 @@ A collection of LeetCode questions
 | [0560-subarray-sum-equals-k](https://github.com/harshathv/Leetcode_problems/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/harshathv/Leetcode_problems/tree/master/0704-binary-search) |
 | [0746-min-cost-climbing-stairs](https://github.com/harshathv/Leetcode_problems/tree/master/0746-min-cost-climbing-stairs) |
+| [0860-lemonade-change](https://github.com/harshathv/Leetcode_problems/tree/master/0860-lemonade-change) |
 | [0977-squares-of-a-sorted-array](https://github.com/harshathv/Leetcode_problems/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
 |  |
@@ -187,6 +188,7 @@ A collection of LeetCode questions
 | [0011-container-with-most-water](https://github.com/harshathv/Leetcode_problems/tree/master/0011-container-with-most-water) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/harshathv/Leetcode_problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0455-assign-cookies](https://github.com/harshathv/Leetcode_problems/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/harshathv/Leetcode_problems/tree/master/0860-lemonade-change) |
 ## Sliding Window
 |  |
 | ------- |
